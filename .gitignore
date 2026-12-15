@@ -1,0 +1,16 @@
+# Compiled Java files
+*.class
+out/
+bin/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local database / data files (added in later phases)
+*.db
+*.sqlite
+data/
